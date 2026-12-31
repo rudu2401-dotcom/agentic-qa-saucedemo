@@ -1,0 +1,33 @@
+
+[
+  {
+    "testName": "Valid Login",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expectedResult": "success"
+  },
+  {
+    "testName": "Invalid Username",
+    "username": "wrong_user",
+    "password": "secret_sauce",
+    "expectedResult": "failure"
+  },
+  {
+    "testName": "Invalid Password",
+    "username": "standard_user",
+    "password": "wrong_password",
+    "expectedResult": "failure"
+  },
+  {
+    "testName": "Empty Username",
+    "username": "",
+    "password": "secret_sauce",
+    "expectedResult": "failure"
+  },
+  {
+    "testName": "Empty Password",
+    "username": "standard_user",
+    "password": "",
+    "expectedResult": "failure"
+  }
+]
